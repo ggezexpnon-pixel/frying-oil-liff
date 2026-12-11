@@ -138,7 +138,7 @@
     // ตั้งค่า 2 บรรทัดนี้ด้วยรหัสของคุณเอง
     // =========================================================================
     const LIFF_ID = "2013138708-KYqdVeuU";
-    const GAS_API_URL = "https://script.google.com/macros/s/วางรหัส_URL_ของคุณที่นี่/exec";
+    const GAS_API_URL = "https://script.google.com/macros/s/AKfycbx02kGIqEZ96cO_uHoTcroafTs8EYaAAARXNeB-K7iD7HxaPAUZzYKKwCKV4kYkWyQs/exec";
 
     let latestReading = null;
     let oilChart = null;
@@ -172,7 +172,7 @@
 
     // 2. ดึงข้อมูลล่าสุดจาก Google Sheets API
     async function fetchSensorData() {
-      if (GAS_API_URL.includes("วางรหัส_URL_ของคุณที่นี่")) return;
+      if (GAS_API_URL.includes("https://script.google.com/macros/s/AKfycbx02kGIqEZ96cO_uHoTcroafTs8EYaAAARXNeB-K7iD7HxaPAUZzYKKwCKV4kYkWyQs/exec")) return;
 
       try {
         const res = await fetch(GAS_API_URL);
