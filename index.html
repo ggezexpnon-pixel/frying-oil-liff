@@ -137,7 +137,7 @@
     // =========================================================================
     // ตั้งค่า 2 บรรทัดนี้ด้วยรหัสของคุณเอง
     // =========================================================================
-    const LIFF_ID = "วาง_LIFF_ID_ของคุณที่นี่";
+    const LIFF_ID = "2013138708-KYqdVeuU";
     const GAS_API_URL = "https://script.google.com/macros/s/วางรหัส_URL_ของคุณที่นี่/exec";
 
     let latestReading = null;
@@ -146,7 +146,7 @@
     // 1. เริ่มต้นระบบ LINE LIFF
     async function initApp() {
       try {
-        if (LIFF_ID !== "วาง_LIFF_ID_ของคุณที่นี่") {
+        if (LIFF_ID !== "2013138708-KYqdVeuU") {
           await liff.init({ liffId: LIFF_ID });
           if (!liff.isLoggedIn()) {
             liff.login();
